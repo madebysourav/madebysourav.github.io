@@ -3193,43 +3193,215 @@ html {
    FOOTER
 ================================= */
 
+
+/* =================================
+   SIGNATURE FOOTER
+================================= */
+
 .footer {
-  padding: 30px 0;
+  background: var(--background);
+  border-top: 1px solid var(--border);
+  padding: 45px 0 25px;
 }
 
-.footer-inner {
+.signature-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+/* =================================
+   FOOTER LOGO
+================================= */
+
+.signature-footer .logo {
+  display: inline-block;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+
+/* =================================
+   DEVELOPER CREDIT
+================================= */
+
+.footer-credit {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+
+/* =================================
+   SOCIAL MEDIA ICONS
+================================= */
+
+.footer-socials {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 20px;
+  justify-content: center;
+  gap: 14px;
 }
 
-.footer-inner p {
-  font-size: 11px;
-  color: var(--muted);
-}
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
-.footer-links {
-  display: flex;
-  gap: 20px;
-}
+  width: 44px;
+  height: 44px;
 
-.footer-links a {
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.footer-links a:hover {
+  background: #eef2ff;
   color: var(--accent);
+
+  border: 1px solid transparent;
+  border-radius: 50%;
+
+  text-decoration: none;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
 }
 
-.copyright {
-  width: 100%;
-  text-align: center;
-  border-top: 1px solid var(--border);
-  padding-top: 20px;
+.footer-social-link svg {
+  display: block;
+  width: 18px;
+  height: 18px;
 }
+
+
+/* =================================
+   SOCIAL ICON HOVER
+================================= */
+
+@media (hover: hover) {
+
+  .footer-social-link:hover {
+    background: #315efb;
+    color: #ffffff;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+      0 6px 18px rgba(49, 94, 251, 0.25);
+  }
+
+}
+
+.footer-social-link:active {
+  transform: scale(0.95);
+}
+
+.footer-social-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+
+/* =================================
+   COPYRIGHT SECTION
+================================= */
+
+.signature-footer-bottom {
+  width: 100%;
+
+  border-top: 1px solid var(--border);
+
+  margin-top: 32px;
+  padding-top: 22px;
+}
+
+.signature-footer .copyright {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+
+/* =================================
+   DARK MODE
+================================= */
+
+[data-theme="dark"] .footer-social-link {
+  background: #263450;
+  color: #819bff;
+}
+
+@media (hover: hover) {
+
+  [data-theme="dark"] .footer-social-link:hover {
+    background: #315efb;
+    color: #ffffff;
+  }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+
+  .footer {
+    padding: 35px 0 22px;
+  }
+
+  .signature-footer .logo {
+    font-size: 25px;
+    margin-bottom: 12px;
+  }
+
+  .footer-credit {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  .footer-social-link {
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer-social-link svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .signature-footer-bottom {
+    margin-top: 25px;
+    padding-top: 18px;
+  }
+
+  .signature-footer .copyright {
+    font-size: 10px;
+  }
+
+}
+
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .footer-social-link {
+    transition: none;
+  }
+
+}
+
 
 
 

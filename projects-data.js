@@ -6,7 +6,7 @@ const projects = [
   {
     title: "Zivmart",
     description: "Personalized gifting ecommerce website",
-    image: "assets/images/zivmart/zivmart.png",
+    image: "assets/images/Zivmart/zivmart.png",
     link: "projects/zivmart.html",
     tags: ["WordPress", "Elementor", "WooCommerce"],
     featured: true
@@ -24,7 +24,7 @@ const projects = [
   {
     title: "LearnWise",
     description: "Education-focused website concept and prototype",
-    image: "assets/images/learnwise/learnwise-cover.png",
+    image: "assets/images/Learnwise/Learnwise.png",
     link: "projects/learnwise.html",
     tags: ["Lovable", "AI-Assisted Prototyping", "Website Concept"],
     featured: true
