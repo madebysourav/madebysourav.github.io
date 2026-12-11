@@ -24,7 +24,7 @@ const projects = [
   {
     title: "LearnWise",
     description: "Education-focused website concept and prototype",
-    image: "assets/images/Learnwise/learnwise.png",
+    image: "assets/images/Learnwise/Learnwise.png",
     link: "projects/learnwise.html",
     tags: ["Lovable", "AI-Assisted Prototyping", "Website Concept"],
     featured: true
