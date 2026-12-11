@@ -6,7 +6,7 @@ const projects = [
   {
     title: "Zivmart",
     description: "Personalized gifting ecommerce website",
-    image: "assets/images/zivmart/zivmart.png",
+    image: "assets/images/Zivmart/zivmart.png",
     link: "projects/zivmart.html",
     tags: ["WordPress", "Elementor", "WooCommerce"],
     featured: true
