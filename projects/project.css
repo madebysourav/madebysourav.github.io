@@ -1,0 +1,308 @@
+
+/* PROJECT CASE STUDY STYLES */
+
+.case-hero {
+  padding: 90px 0 55px;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 45px;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.case-hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(40px, 6vw, 66px);
+  line-height: 1.15;
+  letter-spacing: -2.5px;
+  max-width: 850px;
+  margin-bottom: 22px;
+}
+
+.case-intro {
+  color: var(--muted);
+  font-size: 16px;
+  max-width: 650px;
+  line-height: 1.9;
+}
+
+.case-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.case-tags span {
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.case-cover {
+  margin: 30px auto 0;
+  width: min(1160px, 90%);
+  min-height: 400px;
+  background: var(--surface);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.case-cover img {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.case-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 35px 0;
+  border-bottom: 1px solid var(--border);
+  border-top: 1px solid var(--border);
+}
+
+.case-detail span {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.case-detail strong {
+  font-size: 14px;
+}
+
+.case-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.case-section {
+  padding: 65px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.case-section h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 28px;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+}
+
+.case-section p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.case-list {
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+
+/* Masonry Gallery */
+
+.case-gallery {
+  columns: 2;
+  column-gap: 18px;
+  margin-top: 30px;
+}
+
+.gallery-item {
+  display: block;
+  break-inside: avoid;
+  margin-bottom: 18px;
+  overflow: hidden;
+  border-radius: 9px;
+  cursor: zoom-in;
+  border: 1px solid var(--border);
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.35s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.025);
+}
+
+/* Lightbox */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.94);
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 85vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.lightbox button {
+  position: absolute;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+  padding: 12px;
+}
+
+.lightbox-close {
+  top: 15px;
+  right: 25px;
+}
+
+.lightbox-prev {
+  left: 15px;
+}
+
+.lightbox-next {
+  right: 15px;
+}
+
+@media (max-width: 600px) {
+  .case-gallery {
+    columns: 1;
+  }
+
+  .lightbox {
+    padding: 15px;
+  }
+
+  .lightbox img {
+    max-width: 100%;
+    max-height: 80vh;
+  }
+
+  .lightbox-prev {
+    left: 0;
+  }
+
+  .lightbox-next {
+    right: 0;
+  }
+}
+
+
+.case-cta {
+  padding: 75px 0;
+  text-align: center;
+}
+
+.case-cta h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+  .case-hero {
+    padding-top: 55px;
+  }
+
+  .case-cover,
+  .case-cover img {
+    min-height: 230px;
+  }
+
+  .case-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .case-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .case-section {
+    padding: 45px 0;
+  }
+}
+
+/* =================================
+   LIGHTBOX IMAGE ZOOM
+================================= */
+
+#lightbox {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+#lightbox-img {
+  cursor: zoom-in;
+
+  transform: translate(0px, 0px) scale(1);
+  transform-origin: center center;
+
+  transition: transform 0.25s ease;
+
+  user-select: none;
+  -webkit-user-drag: none;
+
+  touch-action: none;
+  will-change: transform;
+}
+
+#lightbox-img.is-zoomed {
+  cursor: grab;
+}
+
+#lightbox-img.is-panning {
+  cursor: grabbing;
+  transition: none;
+}
+
+#lightbox-img.is-wheel-zooming {
+  transition: none;
+}
+
+/* Keep lightbox controls above the image */
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+  z-index: 10;
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #lightbox-img {
+    transition: none;
+  }
+
+}

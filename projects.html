@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>All Projects | Sourav Ghosh</title>
+
+  <meta name="description"
+    content="Explore my portfolio of WordPress, Wix, ecommerce, business websites and website concept projects.">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="all-projects.css">
+
+
+<script>
+  (() => {
+
+    let savedTheme = null;
+
+    try {
+      savedTheme = localStorage.getItem("portfolio-theme");
+    } catch {}
+
+    const theme =
+      savedTheme === "dark" ? "dark" : "light";
+
+    document.documentElement.setAttribute(
+      "data-theme",
+      theme
+    );
+
+  })();
+</script>
+
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div id="global-header"></div>
+
+  <main>
+
+    <!-- Page Introduction -->
+    <section class="all-projects-hero container">
+
+      <a href="index.html#work" class="projects-back-link">
+        ← Back to Home
+      </a>
+
+      <p class="eyebrow">MY PORTFOLIO</p>
+
+      <h1>Selected work & projects.</h1>
+
+      <p class="all-projects-intro">
+        A collection of websites, ecommerce platforms,
+        digital experiences and creative concepts showcasing
+        my approach to web development and design.
+      </p>
+
+    </section>
+
+    <!-- All Projects -->
+    <section class="all-projects-section">
+
+      <div class="container">
+
+        <!-- Projects will be loaded here -->
+        <div class="all-projects-grid" id="all-projects-grid">
+        </div>
+
+        <!-- Loading Indicator -->
+        <div class="projects-loader" id="projects-loader">
+          <div class="loading-spinner"></div>
+          <p>Loading more projects...</p>
+        </div>
+
+        <!-- End Message -->
+        <p class="projects-end" id="projects-end" hidden>
+          You've reached the end. More projects coming soon.
+        </p>
+
+        <!-- Scroll Detection -->
+        <div id="scroll-sentinel" aria-hidden="true"></div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <div id="global-footer"></div>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+<script src="components.js"></script>  
+<script src="projects-data.js"></script>
+<script src="all-projects.js"></script>
+</body>
+</html>
