@@ -3193,15 +3193,10 @@ html {
    FOOTER
 ================================= */
 
-
-/* =================================
-   SIGNATURE FOOTER
-================================= */
-
 .footer {
   background: var(--background);
   border-top: 1px solid var(--border);
-  padding: 45px 0 25px;
+  padding: 45px 0 45px;
 }
 
 .signature-footer {
@@ -3209,6 +3204,7 @@ html {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  padding-top: 45px;
 }
 
 
