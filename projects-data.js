@@ -9,7 +9,7 @@ const projects = [
     image: "assets/images/Zivmart/zivmart.png",
     link: "projects/zivmart.html",
     tags: ["WordPress", "Elementor", "WooCommerce"],
-    featured: true
+    featured: false
   },
 
   {
@@ -37,6 +37,42 @@ const projects = [
     link: "projects/lucy-dreams.html",
     tags: ["Wix", "Web Development", "Responsive Design"],
     featured: true
+  },
+
+  {
+    title: "Change With Jamila",
+    description: "COACHING & PERSONAL BRAND WEBSITE",
+    image: "assets/images/change_with_jamila/changewithjamila.png",
+    link: "projects/change-with-jamila.html",
+    tags: ["Wix", "Web Development", "Responsive Design"],
+    featured: false
+  },
+
+  {
+    title: "Padel Dept.",
+    description: "Website to sell custom-designed padel card game",
+    image: "assets/images/padel-dept/padeldept.png",
+    link: "projects/padel-dept.html",
+    tags: ["Shopify", "E-commerce", "Responsive Design"],
+    featured: true
+  },
+
+  {
+    title: "The Dripps",
+    description: "An online store for everyday footwear.",
+    image: "assets/images/the_dripps/thedripps.png",
+    link: "projects/the-dripps.html",
+    tags: ["Shopify", "E-commerce", "Responsive Design"],
+    featured: false
+  },
+
+  {
+    title: "MergerSage",
+    description: "Professional Business Consulting website",
+    image: "assets/images/mergersage/mergersage.png",
+    link: "projects/mergersage.html",
+    tags: ["Squarespace", "Figma to Website", "Responsive Design"],
+    featured: false
   }
 
 ];
